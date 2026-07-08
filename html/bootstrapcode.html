@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa hàng Linh kiện PC - Chuyển Giao Diện Chi Tiết</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/bootstrap.css">
+</head>
+<body class="bg-light py-4">
+
+<div class="container bg-white p-4 shadow-sm rounded">
+
+    <div id="product-list-view">
+        <h2 class="text-center fw-bold mb-4 text-dark title-header">thông tin sản phẩm</h2>
+        
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+            <div class="col">
+                <div class="card h-100 product-card" data-id="cpu-i9">
+                   <img src="../assets/images/bootstrap/cpu.jpg" 
+class="card-img-top product-img" 
+alt="CPU Intel">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title product-name fw-bold fs-6 flex-grow-1">CPU Intel Core i9-14900K (Up To 6.0GHz, 24 Nhân 32 Luồng)</h5>
+                        <p class="card-text product-price text-danger fw-bold fs-5 mb-3">15.500.000VNĐ</p>
+                        <button class="btn btn-cyan w-100 fw-bold btn-detail">Chi Tiết</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 product-card" data-id="vga-rtx4090">
+                  <img src="../assets/images/bootstrap/card.jpg" 
+class="card-img-top product-img" 
+alt="VGA RTX 4090">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title product-name fw-bold fs-6 flex-grow-1">Card Màn Hình ASUS ROG Strix GeForce RTX 4090 24GB</h5>
+                        <p class="card-text product-price text-danger fw-bold fs-5 mb-3">56.990.000VNĐ</p>
+                        <button class="btn btn-cyan w-100 fw-bold btn-detail">Chi Tiết</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100 product-card" data-id="ram-corsair">
+                 <img src="../assets/images/bootstrap/ram.jpg" 
+class="card-img-top product-img" 
+alt="RAM DDR5">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title product-name fw-bold fs-6 flex-grow-1">RAM Corsair Dominator Platinum RGB 32GB (2x16GB) DDR5 6000MHz</h5>
+                        <p class="card-text product-price text-danger fw-bold fs-5 mb-3">4.250.000VNĐ</p>
+                        <button class="btn btn-cyan w-100 fw-bold btn-detail">Chi Tiết</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+	
+
+
+    <div id="product-detail-view" class="d-none">
+        <button id="btn-back" class="btn btn-outline-secondary mb-4 fw-bold">
+            <i class="bi bi-arrow-left"></i> Quay lại danh sách
+        </button>
+
+        <div class="row g-4 mb-4">
+            <div class="col-12 col-md-4 text-center">
+                <div class="border rounded p-3 bg-white shadow-sm">
+                    <img id="detail-img" src="" class="img-fluid" alt="Sản phẩm">
+                </div>
+            </div>
+            <div class="col-12 col-md-8">
+                <h1 id="detail-title" class="fw-bold h2 mb-2 text-dark"></h1>
+                <div class="mb-3">
+                    <span id="detail-current-price" class="text-danger fw-bold fs-3"></span>
+                    <span id="detail-old-price" class="text-muted text-decoration-line-through ms-3 fs-6"></span>
+                </div>
+                
+                <h6 class="fw-bold text-dark mb-2 fs-5">Mô tả sản phẩm:</h6>
+                <p id="detail-desc" class="text-secondary lh-base mb-4"></p>
+                
+                <h6 class="fw-bold text-dark mb-2 fs-5">Thông số kỹ thuật:</h6>
+                <ul id="detail-specs" class="list-unstyled text-secondary lh-lg ps-0">
+                    </ul>
+            </div>
+        </div>
+
+        <hr class="text-muted my-4">
+
+        <h5 class="fw-bold mb-3 text-dark">Sản phẩm tương tự</h5>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 g-3">
+            <div class="col text-center">
+                <div class="card border-0 h-100 bg-light">
+                    <img src="../assets/images/bootstrap/ry9.jpg" class="card-img-top product-img" alt="Ryzen 9">
+                    <div class="card-body p-2">
+                        <p class="card-text small text-dark fw-medium mb-0">CPU AMD Ryzen 9 7950X</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col text-center">
+                <div class="card border-0 h-100 bg-light">
+                     <img src="../assets/images/bootstrap/i7.jpg" class="card-img-top product-img" alt="core i7">
+                    <div class="card-body p-2">
+                        <p class="card-text small text-dark fw-medium mb-0">CPU Intel Core i7-14700K</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col text-center">
+                <div class="card border-0 h-100 bg-light">
+                    <img src="../assets/images/bootstrap/main.jpg" class="card-img-top product-img" alt="Mainboard">
+                    <div class="card-body p-2">
+                        <p class="card-text small text-dark fw-medium mb-0">Mainboard ASUS ROG Z790</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col text-center">
+                <div class="card border-0 h-100 bg-light">
+                    <img src="../assets/images/bootstrap/Tản.jpg" class="card-img-top product-img" alt="Tản nhiệt">
+                    <div class="card-body p-2">
+                        <p class="card-text small text-dark fw-medium mb-0">Tản nhiệt nước AIO 360mm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../js/bootstrap.js"></script>
+</body>
+</html>

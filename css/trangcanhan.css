@@ -1,0 +1,330 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+body{
+
+    background:linear-gradient(135deg,#dbeafe,#bfdbfe);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+
+
+/* Khung chính */
+
+.container{
+
+    width:950px;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:25px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,0.15);
+
+}
+
+
+
+/* Phần đầu trang */
+
+.header{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:45px;
+
+    padding-bottom:35px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+
+
+/* Ảnh đại diện */
+
+.avatar{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+
+.avatar img{
+
+    width:200px;
+
+    height:200px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:6px solid #2563eb;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+}
+
+
+
+/* Nội dung giới thiệu */
+
+.intro{
+
+    flex:1;
+
+}
+
+
+
+.intro h1{
+
+    font-size:42px;
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.intro h3{
+
+    font-size:22px;
+
+    color:#555;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.intro p{
+
+    font-size:19px;
+
+    line-height:1.8;
+
+    color:#333;
+
+}
+
+
+
+/* Nút */
+
+button{
+
+    margin-top:20px;
+
+    padding:13px 30px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+}
+
+
+
+button:hover{
+
+    background:#1d4ed8;
+
+    transform:scale(1.05);
+
+}
+
+
+
+/* Card */
+
+.card{
+
+    margin-top:30px;
+
+    padding:30px;
+
+    background:#f8fafc;
+
+    border-radius:18px;
+
+    border-left:6px solid #2563eb;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+}
+
+
+
+.card h2{
+
+    font-size:26px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* Bảng thông tin */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+td{
+
+    padding:15px;
+
+    font-size:18px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+
+
+/* Hai cột */
+
+.content{
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+
+
+.content .card{
+
+    flex:1;
+
+}
+
+
+
+/* Danh sách */
+
+li{
+
+    list-style:none;
+
+    font-size:18px;
+
+    margin:15px 0;
+
+}
+
+
+
+/* Liên hệ */
+
+.contact p{
+
+    font-size:18px;
+
+    margin:12px 0;
+
+}
+
+
+
+/* Footer */
+
+.footer{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    font-size:16px;
+
+    color:#777;
+
+}
+
+
+
+/* Điện thoại */
+
+@media(max-width:700px){
+
+
+    body{
+
+        align-items:flex-start;
+
+    }
+
+
+    .container{
+
+        width:100%;
+
+        padding:25px;
+
+    }
+
+
+    .header{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+
+    .content{
+
+        flex-direction:column;
+
+    }
+
+}

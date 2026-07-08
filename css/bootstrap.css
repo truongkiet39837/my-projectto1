@@ -1,0 +1,66 @@
+/* Chuẩn hóa kiểu chữ viết thường và chữ cái đầu viết hoa giống ảnh của bạn */
+.title-header {
+    text-transform: lowercase;
+}
+.title-header::first-letter {
+    text-transform: uppercase;
+}
+
+/* Định cấu hình ảnh trong Bootstrap Card để ảnh không bị bóp méo tỉ lệ */
+.product-img {
+    height: 230px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: #fff;
+}
+
+.similar-img {
+    height: 120px;
+    object-fit: contain;
+    padding: 8px;
+    background-color: transparent;
+}
+
+/* Nút bấm màu xanh đặc trưng Cyan chuẩn tông màu ban đầu */
+.btn-cyan {
+    background-color: #00cbfd;
+    color: #fff;
+    border: none;
+    transition: background-color 0.2s ease-in-out, transform 0.1s;
+}
+
+.btn-cyan:hover {
+    background-color: #00b0df;
+    color: #fff;
+}
+
+.btn-cyan:active {
+    transform: scale(0.98);
+}
+
+/* Tạo hiệu ứng nổi khối đổ bóng nhẹ mượt mà khi rê chuột qua Card sản phẩm */
+.product-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-color: #e0e0e0;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Tùy biến dấu chấm đầu dòng bằng chính mã màu xanh Cyan làm điểm nhấn cho thông số kỹ thuật */
+#detail-specs li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 6px;
+}
+#detail-specs li::before {
+    content: "•";
+    color: #00cbfd;
+    font-weight: bold;
+    font-size: 1.2rem;
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
